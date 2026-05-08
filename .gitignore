@@ -50,3 +50,6 @@ next-env.d.ts
 
 
 !.dev.vars.example
+
+.install_stdout.txt
+.preview_stdout.txt
